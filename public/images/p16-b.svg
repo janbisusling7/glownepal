@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+<rect width="400" height="400" fill="#f8f0dc"/>
+<circle cx="330" cy="70" r="46" fill="#fff" opacity=".45"/>
+<circle cx="70" cy="330" r="30" fill="#fff" opacity=".35"/>
+<g transform="rotate(-24 200 340)">
+<rect x="195" y="200" width="10" height="140" rx="5" fill="#e8628f"/>
+<rect x="193" y="170" width="14" height="34" rx="3" fill="#c9a14a"/>
+<ellipse cx="200" cy="150" rx="14.0" ry="26" fill="#f3d2dc"/>
+</g>
+<g transform="rotate(-12 200 340)">
+<rect x="195" y="200" width="10" height="140" rx="5" fill="#e8628f"/>
+<rect x="193" y="170" width="14" height="34" rx="3" fill="#c9a14a"/>
+<ellipse cx="200" cy="150" rx="11.0" ry="20" fill="#f3d2dc"/>
+</g>
+<g transform="rotate(0 200 340)">
+<rect x="195" y="200" width="10" height="140" rx="5" fill="#e8628f"/>
+<rect x="193" y="170" width="14" height="34" rx="3" fill="#c9a14a"/>
+<ellipse cx="200" cy="150" rx="15.0" ry="30" fill="#f3d2dc"/>
+</g>
+<g transform="rotate(12 200 340)">
+<rect x="195" y="200" width="10" height="140" rx="5" fill="#e8628f"/>
+<rect x="193" y="170" width="14" height="34" rx="3" fill="#c9a14a"/>
+<ellipse cx="200" cy="150" rx="10.0" ry="18" fill="#f3d2dc"/>
+</g>
+<g transform="rotate(24 200 340)">
+<rect x="195" y="200" width="10" height="140" rx="5" fill="#e8628f"/>
+<rect x="193" y="170" width="14" height="34" rx="3" fill="#c9a14a"/>
+<ellipse cx="200" cy="150" rx="13.0" ry="22" fill="#f3d2dc"/>
+</g>
+<text x="200" y="362" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#5b3a46">Brush Set</text>
+<text x="200" y="384" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#9c7a2e">Ships from China · 10–15 days to Nepal</text>
+</svg>

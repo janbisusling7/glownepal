@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+<rect width="400" height="400" fill="#f8f0dc"/>
+<circle cx="330" cy="70" r="46" fill="#fff" opacity=".45"/>
+<circle cx="70" cy="330" r="30" fill="#fff" opacity=".35"/>
+<circle cx="200" cy="210" r="112" fill="#c9a14a"/>
+<circle cx="200" cy="210" r="100" fill="#f6c9d6"/>
+<circle cx="200" cy="210" r="70" fill="#f1d4b8" opacity=".55"/>
+<circle cx="180" cy="190" r="18" fill="#fff" opacity=".45"/>
+<text x="200" y="362" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#5b3a46">Cushion SPF35</text>
+<text x="200" y="384" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#9c7a2e">Ships from China · 10–15 days to Nepal</text>
+</svg>

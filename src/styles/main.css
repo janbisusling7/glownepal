@@ -1,0 +1,156 @@
+/* Global styles: brand colours (pink + gold), page width, product grid.
+   Mobile first: the base rules are for phones, @media rules add more for bigger screens. */
+
+:root {
+  --gn-pink: #e8628f;
+  --gn-pink-dark: #c2456f;
+  --gn-pink-light: #fdeef3;
+  --gn-gold: #c9a14a;
+  --gn-gold-dark: #9c7a2e;
+  --gn-gold-light: #f8f0dc;
+  --gn-text: #3b2f34;
+  --gn-muted: #8c7d82;
+  --gn-border: #f2e4ea;
+
+  /* Make Element Plus buttons, links, tabs etc. use our pink */
+  --el-color-primary: #e8628f;
+  --el-color-primary-light-3: #ef91b1;
+  --el-color-primary-light-5: #f4b1c7;
+  --el-color-primary-light-7: #f8d0dd;
+  --el-color-primary-light-8: #fae0e9;
+  --el-color-primary-light-9: #fdeff4;
+  --el-color-primary-dark-2: #ba4e72;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--gn-text);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
+    'PingFang SC', 'Microsoft YaHei', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.page-title {
+  font-size: 22px;
+  margin: 8px 0 16px;
+}
+
+.section-title {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin: 28px 0 14px;
+}
+
+.section-title h2 {
+  font-size: 20px;
+  margin: 0;
+}
+
+.section-title h2::after {
+  content: '';
+  display: block;
+  width: 36px;
+  height: 3px;
+  margin-top: 6px;
+  border-radius: 2px;
+  background: var(--gn-gold);
+}
+
+.section-title a {
+  color: var(--gn-pink);
+  font-size: 14px;
+}
+
+/* Product grid: 2 columns on phones, 3 on tablets, 4 on laptops */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+@media (min-width: 768px) {
+  .page {
+    padding: 24px;
+  }
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .product-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.price {
+  color: var(--gn-pink-dark);
+  font-weight: 700;
+}
+
+.old-price {
+  color: var(--gn-muted);
+  text-decoration: line-through;
+  font-size: 13px;
+  margin-left: 6px;
+}
+
+.zh {
+  color: var(--gn-muted);
+  font-size: 13px;
+}
+
+.muted {
+  color: var(--gn-muted);
+}
+
+.gold-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--gn-gold-light);
+  color: var(--gn-gold-dark);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.soft-card {
+  background: #fff;
+  border: 1px solid var(--gn-border);
+  border-radius: 14px;
+  padding: 16px;
+}
+
+/* Gold outline button used next to pink primary buttons */
+.btn-gold.el-button {
+  --el-button-text-color: var(--gn-gold-dark);
+  --el-button-border-color: var(--gn-gold);
+  --el-button-hover-text-color: #fff;
+  --el-button-hover-bg-color: var(--gn-gold);
+  --el-button-hover-border-color: var(--gn-gold);
+}

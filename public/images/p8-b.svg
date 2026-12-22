@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+<rect width="400" height="400" fill="#f8f0dc"/>
+<circle cx="330" cy="70" r="46" fill="#fff" opacity=".45"/>
+<circle cx="70" cy="330" r="30" fill="#fff" opacity=".35"/>
+<g transform="rotate(25 200 210)">
+<rect x="183" y="70" width="34" height="125" rx="8" fill="#c9a14a"/>
+<rect x="180" y="190" width="40" height="155" rx="12" fill="#2f2a2c"/>
+<rect x="190" y="210" width="8" height="110" rx="4" fill="#fff" opacity=".35"/>
+</g>
+<text x="200" y="362" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#5b3a46">Curl Mascara</text>
+<text x="200" y="384" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#9c7a2e">Ships from China · 10–15 days to Nepal</text>
+</svg>

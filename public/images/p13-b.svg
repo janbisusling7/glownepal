@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+<rect width="400" height="400" fill="#f8f0dc"/>
+<circle cx="330" cy="70" r="46" fill="#fff" opacity=".45"/>
+<circle cx="70" cy="330" r="30" fill="#fff" opacity=".35"/>
+<rect x="140" y="165" width="120" height="175" rx="22" fill="#ffc7a8"/>
+<rect x="156" y="185" width="20" height="130" rx="10" fill="#fff" opacity=".35"/>
+<rect x="176" y="132" width="48" height="36" rx="6" fill="#c9a14a"/>
+<rect x="190" y="104" width="20" height="30" fill="#e3c98a"/>
+<rect x="168" y="94" width="70" height="16" rx="6" fill="#e8628f"/>
+<rect x="232" y="98" width="34" height="9" rx="4" fill="#e8628f"/>
+<text x="200" y="362" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#5b3a46">Peach Body Lotion</text>
+<text x="200" y="384" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#9c7a2e">Ships from China · 10–15 days to Nepal</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+<rect width="400" height="400" fill="#fdecee"/>
+<circle cx="330" cy="70" r="46" fill="#fff" opacity=".45"/>
+<circle cx="70" cy="330" r="30" fill="#fff" opacity=".35"/>
+<rect x="163" y="222" width="74" height="120" rx="6" fill="#c9a14a"/>
+<rect x="163" y="222" width="74" height="12" fill="#e3c98a"/>
+<rect x="172" y="168" width="56" height="58" rx="3" fill="#2f2a2c"/>
+<path d="M176 170 L176 112 Q176 100 190 104 L224 132 L224 170 Z" fill="#c8243f"/>
+<text x="200" y="375" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#5b3a46">Rose Red Lipstick</text>
+
+</svg>
